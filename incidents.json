@@ -180,6 +180,26 @@
     "description": "UKMTO has received a report of an incident 11NM northeast off Lima, Oman. The CSO of a tanker reports the vessel has been struck by an unknown projectile which has caused damage to the engine room. The tanker is not under command and the regional Coast Guard have been informed. There are no reported causalities or environmental impact. Authorities are investigating."
   },
   {
+    "number": "UKMTO WARNING 102-26",
+    "warning_number": "102-26",
+    "date": "31 JUL 2026",
+    "time": "2206 UTC",
+    "type": "ATTACK",
+    "location": "LOCATION NOT SPECIFIED",
+    "vessel": "VESSEL NOT NAMED",
+    "description": "UKMTO has received a report of an incident 21NM northeast of Khasab, Oman. The Master of a tanker reports seeing a large splash and explosion in close proximity to the vessel. No damage to the vessel has been reported at this time. Authorities are investigating."
+  },
+  {
+    "number": "UKMTO WARNING 095-26",
+    "warning_number": "095-26",
+    "date": "22 JUL 2026",
+    "time": "2000 UTC",
+    "type": "ATTACK",
+    "location": "LOCATION NOT SPECIFIED",
+    "vessel": "VESSEL NOT NAMED",
+    "description": "UKMTO has received a report of an incident 70NM southwest of AL SHUQAIQ, Saudi Arabia. The Master of a tanker reports being struck by an unknown projectile which has caused a fire onboard that the crew are currently fighting. There are no reported casualties and no environmental impact. Authorities are investigating."
+  },
+  {
     "number": "UKMTO WARNING 094-26",
     "warning_number": "094-26",
     "date": "20 JUL 2026",
@@ -210,6 +230,16 @@
     "description": "UKMTO has received a report of an incident 17NM east of Dibba, United Arab Emirates. The Master of a vessel reports being struck by an unknown projectile causing damage to the steering gear. All the crew are reported as safe. There is no environmental impact. Authorities are investigating."
   },
   {
+    "number": "UKMTO WARNING 090-26",
+    "warning_number": "090-26",
+    "date": "17 JUL 2026",
+    "time": "0800 UTC",
+    "type": "SUSPICIOUS ACTIVITY",
+    "location": "GULF OF ADEN",
+    "vessel": "VESSEL NOT NAMED",
+    "description": "UKMTO has received a report of an incident 65NM south of Al Mukalla, Yemen. Military authorities have reported that the vessel was boarded by unauthorised personnel whilst transiting east in the Gulf of Aden. Authorities are investigating."
+  },
+  {
     "number": "UKMTO WARNING 088-26",
     "warning_number": "088-26",
     "date": "16 JUL 2026",
@@ -218,6 +248,26 @@
     "location": "LOCATION NOT SPECIFIED",
     "vessel": "VESSEL NOT NAMED",
     "description": "UKMTO has received a report of an incident 19NM east of Khasab, Oman. A tanker has reported being hit by an unknown projectile causing minor structural damage to the port side. All crew are safe and accounted for, no environmental impact has been reported and the vessel is continuing to its next port of call. Authorities are investigating."
+  },
+  {
+    "number": "UKMTO WARNING 085-26",
+    "warning_number": "085-26",
+    "date": "13 JUL 2026",
+    "time": "2104 UTC",
+    "type": "ATTACK",
+    "location": "LOCATION NOT SPECIFIED",
+    "vessel": "VESSEL NOT NAMED",
+    "description": "UKMTO has received a report of an incident 40NM northeast of Qalhat, Oman. The Master of a Tanker reports being hit by an unknown projectile on the starboard side engine room. All crew are safe and accounted for with no environmental impact reported."
+  },
+  {
+    "number": "UKMTO WARNING 084-26",
+    "warning_number": "084-26",
+    "date": "13 JUL 2026",
+    "time": "1019 UTC",
+    "type": "SUSPICIOUS ACTIVITY",
+    "location": "LOCATION NOT SPECIFIED",
+    "vessel": "VESSEL NOT NAMED",
+    "description": "UKMTO has received a report of an incident 50NM south of Aden, Yemen. A tanker travelling east in the IRTC has reported being approached by 6 small boats approaching from the starboard side. One small boat has closed to 5 cables and the AST on board the tanker has fired warning shots. The other 5 small boats have remained at 1NM. Authorities are investigating."
   },
   {
     "number": "UKMTO WARNING 083-26",
@@ -248,55 +298,5 @@
     "location": "LOCATION NOT SPECIFIED",
     "vessel": "VESSEL NOT NAMED",
     "description": "UKMTO has received a report of an incident 30NM southwest of Al Hudaydah, Yemen. A cargo vessel has triggered a distress alert stating that they are under attack by unknown armed assailants. Authorities are investigating."
-  },
-  {
-    "number": "UKMTO WARNING 077-26",
-    "warning_number": "077-26",
-    "date": "01 JUL 2026",
-    "time": "0715 UTC",
-    "type": "SUSPICIOUS ACTIVITY",
-    "location": "LOCATION NOT SPECIFIED",
-    "vessel": "VESSEL NOT NAMED",
-    "description": "UKMTO has received a report of an incident 76NM south of BALHAF, YEMEN. UPDATE 001 – UKMTO have been informed that the suspicious small craft has now departed from the vessel but remains active in the area and could possibly be a risk to other vessels. CSO reports the vessel has minor damage on the bridge and confirms it’s one suspicious small craft with 4 POB, armed with RPG. UPDATE 002 – UKMTO Warning 077_26 has been reclassified as an ILLEGAL BOARDING. The Master has further reported that the unauthorised personnel caused damage to the bridge and several adjacent compartments. The crew remain secure in the citadel and are reported safe UKMTO are continuing to investigate."
-  },
-  {
-    "number": "UKMTO WARNING 074-26",
-    "warning_number": "074-26",
-    "date": "25 JUN 2026",
-    "time": "1410 UTC",
-    "type": "ATTACK",
-    "location": "LOCATION NOT SPECIFIED",
-    "vessel": "VESSEL NOT NAMED",
-    "description": "UKMTO has received a report of an incident 7.5NM southeast of Dahit, Oman. A cargo vessel has been hit on the starboard side by an unknown projectile, causing damage to the bridge. Master has reported no casualties and no environmental impact. Authorities are investigating."
-  },
-  {
-    "number": "UKMTO WARNING 072-26",
-    "warning_number": "072-26",
-    "date": "21 JUN 2026",
-    "time": "1319 UTC",
-    "type": "SUSPICIOUS ACTIVITY",
-    "location": "LOCATION NOT SPECIFIED",
-    "vessel": "VESSEL NOT NAMED",
-    "description": "UKMTO has received a report of an incident 50NM southeast of Al-Shihr, Yemen. The Master of a product tanker reported being approached by a skiff carrying five armed persons who appeared to be attempting to board the vessel. In response, the vessel conducted evasive manoeuvres and altered course away from the skiff. Vessel is now proceeding to its next port of call. The vessel and crew are reported safe. Authorities are investigating."
-  },
-  {
-    "number": "UKMTO WARNING 071-26",
-    "warning_number": "071-26",
-    "date": "17 JUN 2026",
-    "time": "1610 UTC",
-    "type": "ATTACK",
-    "location": "LOCATION NOT SPECIFIED",
-    "vessel": "VESSEL NOT NAMED",
-    "description": "UKMTO has received a report of an incident 105NM northeast of Aden, Yemen. A vessel has been approached to within 4 meters and fired upon by 2 skiffs with an unknown number of armed persons on board. The vessel has deployed security team and returned fire. The suspect vessels have now disengaged and are in excess 4NM of the vessel. The crew are safe."
-  },
-  {
-    "number": "UKMTO WARNING 070-26",
-    "warning_number": "070-26",
-    "date": "15 JUN 2026",
-    "time": "1335 UTC",
-    "type": "ATTACK",
-    "location": "LOCATION NOT SPECIFIED",
-    "vessel": "VESSEL NOT NAMED",
-    "description": "UKMTO has received a report of an incident 111NM southeast of Aden, Yemen. A tanker has reported being approached by a small skiff with 4 crew. The crew of the skiff were armed and opened fire on the vessel with an RPG. Authorities are investigating."
   }
 ]
